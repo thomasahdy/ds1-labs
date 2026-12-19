@@ -1,0 +1,5 @@
+# Packages for the Lecture 04a lab. Install inside your virtual environment:
+#   pip install -r requirements.txt
+numpy>=1.26
+pytest>=8.0
+scikit-learn>=1.4
